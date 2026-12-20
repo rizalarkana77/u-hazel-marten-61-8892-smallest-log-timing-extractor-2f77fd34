@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/rizalarkana77/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
 [![reward](https://make.fun/badge/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/rizalarkana77/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-smallest-log-timing-extractor-2f77fd34)
 
-A make.fun bounty entry: a 141-byte Python 3 program that reads log
+A make.fun bounty entry: a 143-byte Python 3 program that reads log
 lines from stdin and prints the total of every `took=<value>ms` timing.
 
 ```sh
